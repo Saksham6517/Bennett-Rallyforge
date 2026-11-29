@@ -25,7 +25,7 @@ Python only uses things that come with it (json, os, webbrowser, datetime, http.
 Install Python 3 from python.org if you don't have it.
 Download or clone this project:
 bash
-git clone https://github.com/<your-username>/Bennett-Rallyforge.git
+[git clone https://github.com/<your-username>/Bennett-Rallyforge.git](https://github.com/Saksham6517/Bennett-Rallyforge)
 cd Bennett-Rallyforge
 Start the app:
 bash
